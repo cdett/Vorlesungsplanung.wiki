@@ -49,13 +49,11 @@ Step 11: SGL fügt Dozent 3 hinzu etc.
 
 Step 11+x: SGL fügt Studenten zu dem Kurs hinzu (lesend) ODER SGL schickt Kalender export link per Mail dann können Studenten das in ihre Kalender einbinden
 
-* [Prozessgrafik](https://github.com/cdett/Vorlesungsplanung/blob/master/pozess.png)
+* [Prozessgrafik](https://github.com/cdett/Vorlesungsplanung/blob/master/pozess.png?raw=true)
 
 # 2. Darstellung der Architektur/IT-Infrastruktur (Bestandsdokument)
 (bzgl. Softkomponenten, Datenbanksystem, Jobs, Dienstprogramme etc.,)
-* [Modle Aufbau](https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png)
-* [Grafik Moodle Aufbau](https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png?raw=true)
-![test](https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png?raw=true)
+![Grafik Moodle Aufbau](https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png?raw=true)
 
 ## Allgemeine Einschränkungen
 
