@@ -107,3 +107,27 @@ Bei Erfüllung aller Systemvoraussetzungen kann das System durch folgende Schrit
 * Export von nur auf einem Kurs bezogene Termine
 * Dozenten nur eigene Termine bearbeiten können
 
+## Noch nicht umgesetzte Anforderungen
+**Soll-Kriterien:**
+1. Der Administrator sollte fähig sein, Vorlesungsbezeichnungen mit den zugehörigen Dozenten im System hinterlegen zu können
+_2. Das System sollte fähig sein, im Kalender Feiertage anzuzeigen-> Kalender Abonnement,feiertage online ics file(Gesunheitstage etc). Diese wird abonniert, so müssen die Termine nicht einzeln eingetragen werden_
+3. Das System sollte fähig sein, die Anzahl und die Bezeichnung der Vorlesungsfächer, die Anzahl der Stunden je Vorlesungsfach, die jeweiligen Dozenten je Vorlesungsfach und die Klausuren (Name, Fächer, Dauer) vom letzten Jahr dem Administrator anzuzeigen 
+4. Der Studierende sollte fähig sein,  alle Termine seines Kurses in einer Ansicht zu sehen
+5. Der Dozent sollte fähig sein, alle Termine aller seiner Kurse in einer Ansicht zu sehen
+6. Der Administrator sollte fähig sein, pro Kurs alle Termine dieses Kurses in einer Ansicht zu sehen
+_7. Das System sollte fähig sein, im Kalender innerhalb eines Kurses mehrere Vorlesungen zur gleichen Zeit anzuzeigen_
+8. Das System sollte dem Administrator die Möglichkeit bieten, einen Warnhinweis zu erhalten, wenn mehrere Vorlesungen zur gleichen Zeit in einem Kurs eingetragen sind
+9. Das System sollte dem Administrator und dem Dozent die Möglichkeit bieten, einen Warnhinweis zu erhalten, wenn Abweichungen von der vorgegebenen Stundenzahl je Kurs und je Vorlesungsfach vorliegen
+10. Das System sollte fähig sein, die Anzahl bzw. die Dauer eingetragener Termine pro Vorlesungsfach mit der vorgegebenen Anzahl Stunden pro Vorlesungsfach abzugleichen
+
+**Kann-Kriterien:**
+1. Der Administrator kann fähig sein, einzustellen, ob und wann das System an den Planungsbeginn erinnert
+2. Der Administrator kann fähig sein, für jeden Prozessschritt editierbare E-Mail Vorlagen (Standardtexte) spezifisch für einzelne Dozenten zu hinterlegen
+3. Der Administrator kann fähig sein, Termine zu formatieren
+4. Der Administrator kann fähig sein, eine Klausurenphase im Kalender einzustellen
+5. Das System kann fähig sein, über Moodle verschickte E-Mails vom Vorjahr anzuzeigen
+6. Das System kann fähig sein, die Klausurenphase visuell im Kalender  zu kennzeichnen
+7. Das System kann dem Administrator die Möglichkeit bieten, nach Ende der Planungsphase einen Hinweis für die Benachrichtigung an den Kurs und Dozenten anzuzeigen
+8. Das System kann fähig sein, den Kalender als PDF mit Zeilenübersicht der Wochen zu exportieren
+9. Das System kann fähig sein, an den Planungsbeginn zu erinnern
+10. Das System kann fähig sein, über Moodle verschickte E-Mails vom Vorjahr zu speichern 
