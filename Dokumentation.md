@@ -9,6 +9,7 @@ DHBW = Duale Hochschule Baden-Württemberg
 Dieses Dokument beinhaltet eine ausführliche technische Dokumentation der Umsetzung der gestellten Anforderungen sowie ein Benutzerhandbuch, welches die Verwendung des Systems für Vorlesungsplanende und Kalendernutzende detailliert erläutert.
 
 ## Zweck/Motivation
+Motivation dieses Projekts ist die Verbesserung und Vereinfachung des Vorlesungsplanungsprozesses der Fakultät Wirtschaft an der DHBW. Dies soll durch Verminderung von Medienbrüchen und der Verwendung einer Onlineplattform mit Kalenderfunktionen, die an der Hochschule bereits etabliert ist, erreicht werden.
 
 ## Zielgruppe/Leserkreis
 Die Zielgruppe dieser Dokumentation sind alle Personen, die am Prozess der Vorlesungsplanung der DHBW Stuttgart Fakultät Wirtschaft beteiligt sind.
@@ -47,15 +48,20 @@ Step 10: passt ggf. Namenskonventionen an und exportiert aktuellen ics Stand
 Step 11: SGL fügt Dozent 3 hinzu etc.
 
 Step 11+x: SGL fügt Studenten zu dem Kurs hinzu (lesend) ODER SGL schickt Kalender export link per Mail dann können Studenten das in ihre Kalender einbinden
+[Moodle Aufbau](https://github.com/cdett/Vorlesungsplanung/blob/master/pozess.png)
 
 # 2. Darstellung der Architektur/IT-Infrastruktur (Bestandsdokument)
 (bzgl. Softkomponenten, Datenbanksystem, Jobs, Dienstprogramme etc.,)
+(https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png)
 
 ## Allgemeine Einschränkungen
 
+
 ## Softwarearchitektur
 
+
 ## Systemvoraussetzungen
+* Moodle Version 3.1
 
 # 3. Festlegungen für die Softwareentwicklung
 ## Quellcode- und Namenskonventionen
@@ -66,7 +72,7 @@ Step 11+x: SGL fügt Studenten zu dem Kurs hinzu (lesend) ODER SGL schickt Kalen
 # 4. Installation (und Starten) der Software
 ## Installation
 Bei Erfüllung aller Systemvoraussetzungen kann das System durch folgende Schritte installiert werden.
-1. 
+1. Schritt eins
 
 # 5. Betrieb
 ## Bedienung der Software
@@ -76,6 +82,7 @@ Bei Erfüllung aller Systemvoraussetzungen kann das System durch folgende Schrit
 ## Aufnahme und Unterbrechung des Betriebs
 ## Laufender Betrieb
 ## Test
+* Testumgebung: 
 ## Benutzerdokumentation 
 (Arbeitsanweisungen, nach Fachgebiet des Sachbearbeiters strukturiert)
 ## Informationen zur grundlegenden Funktionsweise der Software
