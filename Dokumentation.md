@@ -54,7 +54,8 @@ Step 11+x: SGL fügt Studenten zu dem Kurs hinzu (lesend) ODER SGL schickt Kalen
 # 2. Darstellung der Architektur/IT-Infrastruktur (Bestandsdokument)
 (bzgl. Softkomponenten, Datenbanksystem, Jobs, Dienstprogramme etc.,)
 * [Modle Aufbau](https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png)
-(https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png?raw=true)
+* [Grafik Moodle Aufbau](https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png?raw=true)
+![test](https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png?raw=true)
 
 ## Allgemeine Einschränkungen
 
