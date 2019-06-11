@@ -48,10 +48,12 @@ Step 10: passt ggf. Namenskonventionen an und exportiert aktuellen ics Stand
 Step 11: SGL fügt Dozent 3 hinzu etc.
 
 Step 11+x: SGL fügt Studenten zu dem Kurs hinzu (lesend) ODER SGL schickt Kalender export link per Mail dann können Studenten das in ihre Kalender einbinden
+
 ![Grafik Prozess](https://github.com/cdett/Vorlesungsplanung/blob/master/pozess.png?raw=true)
 
 # 2. Darstellung der Architektur/IT-Infrastruktur (Bestandsdokument)
 (bzgl. Softkomponenten, Datenbanksystem, Jobs, Dienstprogramme etc.,)
+
 ![Grafik Moodle Aufbau](https://github.com/cdett/Vorlesungsplanung/blob/master/Moodleaufbau.png?raw=true)
 
 ## Allgemeine Einschränkungen
