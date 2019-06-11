@@ -32,7 +32,12 @@
 * [Test](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#test)
 * [Benutzerdokumentation](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#benutzerdokumentation)
 * [Informationen zur grundlegenden Funktionsweise der Software](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#informationen-zur-grundlegenden-funktionsweise-der-software)
-* []()
-* []()
-* * [Kapitel](link)
+* [Customizing Dokumentation](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#customizing-dokumentation)
+* [6. Sicherheitshinweise](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#6-sicherheitshinweise)
+
+[7. Disastermanagement](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#7-disastermanagement)
+* [Fehlersuche und Fehlerbehebung, Ratschläge zur Problembehandlung](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#fehlersuche-und-fehlerbehebung-ratschl%C3%A4ge-zur-problembehandlung)
+
+[8. Hinweis auf weiterführende Informationsquellen und Literaturtipps](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#8-hinweis-auf-weiterf%C3%BChrende-informationsquellen-und-literaturtipps)
+* [Schulungsunterlagen](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#schulungsunterlagen)
 
