@@ -8,6 +8,9 @@
 * [Zielgruppe/Leserkreis](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#zielgruppeleserkreis)
 * []()
 * []()
+* []()
+* []()
+* []()
 * [2. Darstellung der Architektur/IT-Infrastruktur](https://github.com/cdett/Vorlesungsplanung/wiki/Dokumentation#2-darstellung-der-architekturit-infrastruktur-bestandsdokument)
 * * [Kapitel](link)
 
