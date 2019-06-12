@@ -6,16 +6,17 @@
 DHBW = Duale Hochschule Baden-Württemberg
 
 ## Inhalt des Dokuments
-Dieses Dokument beinhaltet eine ausführliche technische Dokumentation der Umsetzung der gestellten Anforderungen sowie ein Benutzerhandbuch, welches die Verwendung des Systems für Vorlesungsplanende und Kalendernutzende detailliert erläutert.
+Dieses Dokument beinhaltet eine ausführliche technische Dokumentation der Umsetzung der gestellten Anforderungen sowie ein Benutzerhandbuch, welches die Verwendung des Systems für Vorlesungsplanende und Kalendernutzende (Studierende, Dozierende, Studiengangsleitung, Sekretariate) detailliert erläutert.
+Weitere Details zur Konzeption und zu Anforderungen an das System sind in dem Paper "Prozessunterstützung der Vorlesungsplanung einer dualen Hochschule" zu finden.
 
 ## Zweck/Motivation
-Motivation dieses Projekts ist die Verbesserung und Vereinfachung des Vorlesungsplanungsprozesses der Fakultät Wirtschaft an der DHBW. Dies soll durch Verminderung von Medienbrüchen und der Verwendung einer Onlineplattform mit Kalenderfunktionen, die an der Hochschule bereits etabliert ist, erreicht werden.
+Motivation dieses Projekts ist die Verbesserung und Vereinfachung des Vorlesungsplanungsprozesses der Fakultät Wirtschaft an der DHBW. Dies soll durch Verminderung von Medienbrüchen und der Verwendung einer Online-Plattform mit Kalenderfunktionen, die an der Hochschule bereits etabliert ist, erreicht werden.
 
 ## Zielgruppe/Leserkreis
 Die Zielgruppe dieser Dokumentation sind alle Personen, die am Prozess der Vorlesungsplanung der DHBW Stuttgart Fakultät Wirtschaft beteiligt sind.
 
 ## Referenzierte Dokumente
-
+* Paper "Prozessunterstützung der Vorlesungsplanung einer dualen Hochschule"
 
 ## Gesetzliche Regelungen
 Datenschutzrichtlinien werden eingehalten, indem keine personenbezogenen Daten mit durch das System bereitgestellt werden. Nutzer werden initial an anderer Stelle angelegt und in diesem System nicht dargelegt.
@@ -23,6 +24,7 @@ Datenschutzrichtlinien werden eingehalten, indem keine personenbezogenen Daten m
 ## Leistungsbeschreibung 
 (Darstellung der Geschäftsprozesse, die durch den Softwarebetrieb unterstützt werden)
 Neuer Prozess der Vorlesungsplanung nach Einführung des Systems:
+
 Step 1: Frau Hentze legt Kurs an
 
 Step 2: SGL trägt Brückentage, Gesundheitstage o.Ä., Vorlesungszeitraum und Klausurenphase ein
