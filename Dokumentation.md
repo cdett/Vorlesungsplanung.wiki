@@ -19,7 +19,7 @@ Die Zielgruppe dieser Dokumentation sind alle Personen, die am Prozess der Vorle
 * Paper "Prozessunterstützung der Vorlesungsplanung einer dualen Hochschule"
 
 ## Gesetzliche Regelungen
-Datenschutzrichtlinien werden eingehalten, indem keine personenbezogenen Daten mit durch das System bereitgestellt werden. Nutzer werden initial an anderer Stelle angelegt und in diesem System nicht dargelegt.
+Datenschutzrichtlinien werden eingehalten, indem keine personenbezogenen Daten durch das System bereitgestellt werden. Nutzer werden initial an anderer Stelle angelegt und in diesem System nicht dargelegt.
 
 ## Leistungsbeschreibung 
 (Darstellung der Geschäftsprozesse, die durch den Softwarebetrieb unterstützt werden)
